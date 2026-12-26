@@ -2,7 +2,7 @@
 
 ![Work Rework](About/Preview.png)
 
-**RimWorld 1.7 · Version 1.0.3 · Harmony required · English / Français**
+**RimWorld 1.7 · Version 1.0.4 · Harmony required · English / Français**
 
 Take control of the Work tab: expand vanilla categories, set individual subtask priorities, reorder work and turn a task into a standalone column.
 
@@ -58,7 +58,7 @@ The development checkout includes build instructions, validation records and Wor
 
 The complete feature set was accepted by the user through version 0.6.2. Version **1.0.0** is the first complete release, prepared from that baseline. Its Workshop item has been created and is currently private.
 
-Version **1.0.1** fixed missing work labels. Version **1.0.2** fixed default priorities for starting colonists and incoming recruits/slaves, and direct subtask activation under disabled categories. Version **1.0.3** uses the configured default for mixed Grouped Pawns Lists commands and collective checkbox activation. The latest fix was user-tested locally; its Workshop update is prepared for the creator to upload.
+Version **1.0.1** fixed missing work labels. Version **1.0.2** fixed default priorities for starting colonists and incoming recruits/slaves, and direct subtask activation under disabled categories. Version **1.0.3** uses the configured default for mixed Grouped Pawns Lists commands and collective checkbox activation. Version **1.0.4** fixes right-click work orders for standalone tasks: assignment is checked against the selected task instead of its original category. Real incapacities and native restrictions remain respected. The fix was user-tested locally; the creator will upload the Workshop update.
 
 Source, scripts and documentation use the existing MIT license. Visual assets are separate: see [LICENSING.md](LICENSING.md). The cover is AI-generated promotional artwork, not an in-game screenshot. The creator-provided mod icon is preserved.
 

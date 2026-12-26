@@ -1,23 +1,36 @@
 {
   "title": "Work Rework",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "authorDisplayName": "Diablood",
   "appId": 294100,
   "packageId": "diablood.workrework",
-  "gitTag": "1.0.3",
+  "gitTag": "1.0.4",
   "summaryEn": "Expand your Work tab: subtask priorities, custom order, standalone tasks and current-work highlighting.",
   "summaryFr": "Un onglet Travail plus précis : priorités par sous-tâche, ordre personnalisé, tâches autonomes et travail courant visible.",
-  "requiredWorkshopItems": [2009463077],
-  "optionalWorkshopItems": [2340773428],
-  "gameGeneratedTags": ["Mod", "1.7"],
+  "requiredWorkshopItems": [
+    2009463077
+  ],
+  "optionalWorkshopItems": [
+    2340773428
+  ],
+  "gameGeneratedTags": [
+    "Mod",
+    "1.7"
+  ],
   "publishedFileId": "3826051737",
   "workshopUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3826051737",
   "requestedVisibility": "private",
-  "status": "updated-download-verified",
+  "status": "update-prepared-awaiting-author-upload",
   "lastUploadedVersion": "1.0.3",
   "localDownloadedVersion": "1.0.3",
   "verifiedVisibility": "private",
-  "localizedDescriptions": ["english", "french"],
-  "localizedChangenotes": ["english", "french"],
+  "localizedDescriptions": [
+    "english",
+    "french"
+  ],
+  "localizedChangenotes": [
+    "english",
+    "french"
+  ],
   "requiredItemsConfigured": true
 }

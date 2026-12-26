@@ -1,6 +1,6 @@
-# Préparation Workshop — Work Rework 1.0.3
+# Préparation Workshop — Work Rework 1.0.4
 
-La version **1.0.3** utilise le défaut configuré pour uniformiser les priorités différentes d'un groupe Grouped Pawns Lists et pour son activation en mode oui/non. Correctif accepté par le retour global Tests OK. Mise à jour Workshop 1.0.3 effectuée par le créateur ; téléchargement vérifié : version, identifiant et onze fichiers SHA256 identiques à la livraison. Visibilité privée toujours demandée ; aucun réglage Steam modifié par l'agent.
+La version **1.0.4** corrige les ordres du clic droit des tâches autonomes : le contrôle utilise la tâche ciblée au lieu de son parent. Correctif accepté par le retour global « Tests OK ». Publication GitHub demandée ; mise à jour Workshop à effectuer par le créateur. Dernier téléchargement Workshop vérifié : 1.0.3, identifiant et onze fichiers conformes. Visibilité privée toujours demandée.
 
 ## État de la page
 
@@ -14,7 +14,7 @@ Premier envoi effectué manuellement par le créateur : [Work Rework](https://st
 - Titre, résumés, dépendances et identifiants : `listing.json`.
 - Texte anglais prêt à copier : `description.en.bbcode.txt`.
 - Texte français prêt à copier : `description.fr.bbcode.txt`.
-- Notes de mise à jour 1.0.3 : `changenote.en.txt` et `changenote.fr.txt`. Anciennes notes 1.0.0 à 1.0.2 archivées sous `changenotes/`.
+- Notes de mise à jour 1.0.4 : `changenote.en.txt` et `changenote.fr.txt`. Anciennes notes 1.0.0 à 1.0.3 archivées sous `changenotes/`.
 - Code sous la licence MIT déjà présente dans le dépôt ; visuels séparés dans `../LICENSING.md`.
 
 Le visuel est une illustration promotionnelle, pas une capture réelle. Pour une galerie supplémentaire, prendre des captures de la version finale : onglet avec parent déplié et tâche autonome, éditeur d'organisation, paramètres maximum/défaut, puis cellules de groupe de Grouped Pawns Lists. L'ancienne capture avec diagnostic technique ne représente pas le rendu final et n'est pas incluse.
@@ -27,7 +27,7 @@ Depuis la racine du projet :
 ./prepare-workshop.ps1
 ```
 
-Le script crée `artifacts/workshop/WorkRework-1.0.3-<horodatage UTC>/WorkRework` et un `manifest.json` adjacent. Le sous-dossier **WorkRework** est le contenu destiné au jeu ; le manifeste reste à côté. Il contient les onze fichiers autorisés : métadonnées, PublishedFileId, icône, aperçu, LoadFolders, DLL propre, README, deux documents de licence et traductions FR/EN.
+Le script crée `artifacts/workshop/WorkRework-1.0.4-<horodatage UTC>/WorkRework` et un `manifest.json` adjacent. Le sous-dossier **WorkRework** est le contenu destiné au jeu ; le manifeste reste à côté. Il contient les onze fichiers autorisés : métadonnées, PublishedFileId, icône, aperçu, LoadFolders, DLL propre, README, deux documents de licence et traductions FR/EN.
 
 Ne pas sélectionner le checkout de développement comme dossier d'envoi. Le code local du jeu 1.7 confirme que l'uploader prend le dossier racine du mod : il faut utiliser le contenu propre, pas les sources, `.git`, outils ou décompilations.
 
@@ -59,11 +59,11 @@ Dans le code local inspecté, l'uploader ne remplace la description que lors de 
 - [Steamworks — processus d'envoi d'un item](https://partner.steamgames.com/doc/features/workshop/implementation#UploadingAWorkshopItem).
 - Licence existante conservée dans `../LICENSE`.
 
-## Mise à jour 1.0.3 à envoyer par le créateur
+## Mise à jour 1.0.4 à envoyer par le créateur
 
-1. Utiliser la copie locale 1.0.3 dans Mods/WorkRework et l'action de mise à jour de l'article existant 3826051737. Ne pas créer de nouvel article.
+1. Utiliser la copie locale 1.0.4 dans Mods/WorkRework et l'action de mise à jour de l'article existant 3826051737. Ne pas créer de nouvel article.
 2. Conserver la visibilité Masquée (privée).
-3. Appliquer la note de version 1.0.3 de changenote.en.txt / changenote.fr.txt dans les langues respectives. Les anciennes notes 1.0.0 à 1.0.2 sont archivées sous changenotes/.
+3. Appliquer la note de version 1.0.4 de changenote.en.txt / changenote.fr.txt dans les langues respectives. Les anciennes notes 1.0.0 à 1.0.2 sont archivées sous changenotes/.
 4. Vérifier après envoi la version téléchargée, les éléments requis (Harmony seul) et la visibilité privée. Signaler la fin de l'envoi pour mettre à jour le suivi local.
 
 La préparation, le tag Git et le déploiement local n'envoient aucune mise à jour Workshop.

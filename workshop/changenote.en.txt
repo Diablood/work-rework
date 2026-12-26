@@ -1,8 +1,8 @@
-Work Rework 1.0.3 — default priority for group commands.
+Work Rework 1.0.4 — manual orders for standalone tasks.
 
-- With Grouped Pawns Lists, the first click on a group cell with mixed priorities now uses the configured default (for example 5), instead of 3.
-- Collective activation in checkbox mode and its menu also use this default. The value is retained when switching back to numeric priorities.
-- Subsequent clicks on a shared value keep their usual cycle. The configured maximum and pawn incapacities remain respected.
-- Clarified the English and French help text.
+- Right-click orders check the selected task’s assignment instead of its original category.
+- Example: Feed prisoner, detached and enabled, can be ordered even when Warden is disabled. The fix applies across work categories.
+- Disabled tasks remain unavailable. Real pawn incapacities, capacities, restrictions and native access checks remain respected.
+- No automatic changes to existing assignments or the save format.
 
-Existing assignments are not changed automatically. RimWorld 1.7; Harmony required. Grouped Pawns Lists remains optional.
+The fix was tested in-game by the author. RimWorld 1.7; Harmony required. Grouped Pawns Lists remains optional.
