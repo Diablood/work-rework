@@ -1,6 +1,6 @@
 # Préparation Workshop — Work Rework 1.0.4
 
-La version **1.0.4** corrige les ordres du clic droit des tâches autonomes : le contrôle utilise la tâche ciblée au lieu de son parent. Correctif accepté par le retour global « Tests OK ». Publication GitHub demandée ; mise à jour Workshop à effectuer par le créateur. Dernier téléchargement Workshop vérifié : 1.0.3, identifiant et onze fichiers conformes. Visibilité privée toujours demandée.
+La version **1.0.4** corrige les ordres du clic droit des tâches autonomes : le contrôle utilise la tâche ciblée au lieu de son parent. Correctif accepté par le retour global « Tests OK ». Publication GitHub 1.0.4 effectuée et vérifiée ; mise à jour Workshop à effectuer par le créateur. Dernier téléchargement Workshop vérifié : 1.0.3, identifiant et onze fichiers conformes. Visibilité privée toujours demandée.
 
 ## État de la page
 
@@ -67,3 +67,9 @@ Dans le code local inspecté, l'uploader ne remplace la description que lors de 
 4. Vérifier après envoi la version téléchargée, les éléments requis (Harmony seul) et la visibilité privée. Signaler la fin de l'envoi pour mettre à jour le suivi local.
 
 La préparation, le tag Git et le déploiement local n'envoient aucune mise à jour Workshop.
+
+## Release GitHub 1.0.4
+
+La [release 1.0.4](https://github.com/Diablood/work-rework/releases/tag/1.0.4) est publiée avec le tag annoté `1.0.4` au commit `94c04f106462ca215be7d6eb646cd99121a50bf0`. Pièces jointes : `WorkRework-1.0.4.zip`, `manifest.json` et `SHA256SUMS.txt`. Les trois fichiers ont été retéléchargés ; les onze fichiers du ZIP correspondent au manifeste et à la copie installée dans Mods/WorkRework. SHA-256 du ZIP : `bdad48f3ac35f390ec08ed3d02679df7deb23bc1ba1d4639a65a6f2e46faa5a3`. Commit du tag distant vérifié. Les tags précédents sont conservés.
+
+La copie locale 1.0.4 est prête pour votre envoi Workshop. Notes FR/EN dans `changenote.fr.txt` et `changenote.en.txt`. Dernier envoi et téléchargement Workshop connus : 1.0.3 ; attendre la confirmation du créateur pour actualiser ces champs.

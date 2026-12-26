@@ -32,5 +32,9 @@
     "english",
     "french"
   ],
-  "requiredItemsConfigured": true
+  "requiredItemsConfigured": true,
+  "githubReleaseUrl": "https://github.com/Diablood/work-rework/releases/tag/1.0.4",
+  "githubReleaseCommit": "94c04f106462ca215be7d6eb646cd99121a50bf0",
+  "githubArchiveSha256": "bdad48f3ac35f390ec08ed3d02679df7deb23bc1ba1d4639a65a6f2e46faa5a3",
+  "githubArchiveVerified": true
 }
