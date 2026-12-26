@@ -1,5 +1,10 @@
 # Historique
 
+## Correctif en cours — ordres manuels des tâches séparées
+
+- Les ordres du clic droit vérifient l’affectation de la tâche ciblée, au lieu du résumé de sa catégorie d’origine. Une tâche autonome active peut être ordonnée même si son ancien parent est désactivé ; une tâche désactivée reste refusée.
+- Correction commune aux catégories de travail, avec conservation des incapacités et restrictions natives. Validation en jeu à effectuer ; version publiée 1.0.3 inchangée.
+
 ## 1.0.3 — valeur initiale des commandes de groupe
 
 - Avec Grouped Pawns Lists, le premier clic gauche/droit sur un groupe aux priorités différentes utilise le défaut configuré (par exemple 5), au lieu de 3.

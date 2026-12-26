@@ -21,6 +21,10 @@ internal static class GameIlContracts
         var scanner = Read("RimWorld", "JobGiver_Work", "TryIssueJobPackage");
         int fields = scanner.Count(instruction => instruction.Op == OpCodes.Ldfld && FieldName(instruction.Operand) == "priorityInType");
         if (fields != 2) throw new Exception($"Scanner IL contract: expected 2 priorityInType reads, found {fields}");
+        var orderMenu = Read("RimWorld", "FloatMenuOptionProvider_WorkGivers", "GetWorkGiverOption");
+        if (orderMenu.Count(instruction => (instruction.Op == OpCodes.Call || instruction.Op == OpCodes.Callvirt) &&
+            MethodName(instruction.Operand) == "GetPriority") != 1)
+            throw new Exception("Work-order menu assignment contract: expected one category priority check.");
         var starting = Read("Verse", "GameInitData", "PrepForMapGen");
         int assignments = 0;
         int disabled = 0;
@@ -45,7 +49,7 @@ internal static class GameIlContracts
         var recruitment = Read("RimWorld", "RecruitUtility", "Recruit");
         if (Calls(recruitment, "SetFaction") != 1 || Calls(recruitment, "SetGuestStatus") != 1)
             throw new Exception("Recruitment/faction work-reset contract changed.");
-        Console.WriteLine("Game IL contracts: three range boundaries, two scanner field reads, starting-pawn assignments and recruitment/slave/faction work reset verified without loading game code.");
+        Console.WriteLine("Game IL contracts: three range boundaries, two scanner field reads, work-order assignment check, starting-pawn assignments and recruitment/slave/faction work reset verified without loading game code.");
 
         void CheckConstants(string ns, string type, string method, int expected)
         {

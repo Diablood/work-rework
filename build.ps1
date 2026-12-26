@@ -26,6 +26,7 @@ Copy-Item -LiteralPath (Join-Path $buildDir 'WorkRework.dll') -Destination (Join
 
 & (Join-Path $projectRoot 'tools\check-project.ps1')
 & (Join-Path $projectRoot 'tools\check-api.ps1') -RimWorldDir $RimWorldDir -HarmonyAssemblyPath $HarmonyAssemblyPath
+& (Join-Path $projectRoot 'tools\check-work-order-patch.ps1') -RimWorldDir $RimWorldDir -HarmonyAssemblyPath $HarmonyAssemblyPath
 
 $testDir = Join-Path $projectRoot 'artifacts\tests'
 & dotnet build (Join-Path $projectRoot 'Tests\WorkRework.LogicTests.csproj') --configuration Release --output $testDir --configfile (Join-Path $projectRoot 'NuGet.Config')

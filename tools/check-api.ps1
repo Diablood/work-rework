@@ -21,7 +21,7 @@ try {
     }
     $flags = [System.Reflection.BindingFlags]'Public,NonPublic,Instance,Static,DeclaredOnly'
     $patchTypes = @($mod.GetTypes() | Where-Object { $_.GetCustomAttributesData().AttributeType.FullName -contains 'HarmonyLib.HarmonyPatch' })
-    if ($patchTypes.Count -ne 26) { throw "Expected 26 patch classes, found $($patchTypes.Count)." }
+    if ($patchTypes.Count -ne 27) { throw "Expected 27 patch classes, found $($patchTypes.Count)." }
     foreach ($patchType in $patchTypes) {
         $patchAttribute = $patchType.GetCustomAttributesData() | Where-Object { $_.AttributeType.FullName -eq 'HarmonyLib.HarmonyPatch' }
         $targetTypeName = $patchAttribute.ConstructorArguments[0].Value.FullName
@@ -52,6 +52,11 @@ try {
             }
         }
         Write-Output "Patch signature verified: $targetTypeName.$targetName"
+    }
+    $orderMenu = $game.GetType('RimWorld.FloatMenuOptionProvider_WorkGivers', $true).GetMethod('GetWorkGiverOption', $flags)
+    if ($orderMenu.IsStatic -or
+        ($orderMenu.GetParameters().ParameterType.FullName -join ',') -ne 'Verse.Pawn,RimWorld.WorkGiverDef,Verse.LocalTargetInfo,RimWorld.FloatMenuContext') {
+        throw 'Work-order menu argument positions changed.'
     }
     $windowType = $game.GetType('RimWorld.MainTabWindow_PawnTable', $true)
     $workerType = $game.GetType('RimWorld.PawnColumnWorker_WorkPriority', $true)
